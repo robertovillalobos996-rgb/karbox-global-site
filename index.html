@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#b80020">
+<meta name="description" content="KARBOX GLOBAL — Software, hardware y soluciones inteligentes. Desarrollamos páginas web, aplicaciones y sistemas a la medida.">
+<title>KARBOX GLOBAL | Tecnología que impulsa tus ideas</title>
+<style>
+:root{--red:#c9002b;--red2:#ff1744;--cyan:#16cfff;--blue:#087bff;--ink:#070b16;--white:#fff}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#070b16;color:#fff;font-family:Inter,Arial,sans-serif;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:radial-gradient(ellipse at 76% 25%,#092d59 0,transparent 38%),radial-gradient(ellipse at 10% 80%,#4a0019 0,transparent 36%),#070b16}
+.snow{position:fixed;inset:0;pointer-events:none;z-index:20}
+nav{height:82px;display:flex;align-items:center;justify-content:space-between;padding:0 6vw;background:#050812d9;border-bottom:1px solid #ffffff20;backdrop-filter:blur(16px);position:absolute;top:0;width:100%;z-index:10}
+.brand{display:flex;align-items:center;gap:12px;font-weight:900;letter-spacing:2px}.brandmark{width:44px;height:44px;border:2px solid var(--cyan);border-radius:12px;display:grid;place-items:center;color:#fff;font-size:30px;font-style:italic;text-shadow:0 0 14px var(--cyan);box-shadow:0 0 18px #00bfff55}.brand small{display:block;font-size:10px;color:var(--cyan);letter-spacing:5px;margin-top:2px}
+.navlinks{display:flex;gap:26px;align-items:center}.navlinks a{color:#e8f5ff;text-decoration:none;font-size:13px;font-weight:700}.navlinks a:hover{color:var(--cyan)}
+.lang{background:#171d2c;border:1px solid #ffffff30;color:#fff;border-radius:20px;padding:9px 13px;cursor:pointer}
+.hero{min-height:780px;padding:145px 6vw 60px;position:relative;overflow:hidden;display:flex;align-items:center;background:linear-gradient(90deg,#050812f2 0%,#071326dd 46%,#07132650 100%)}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#070b16 0%,transparent 28%,transparent 80%,#070b16aa 100%);pointer-events:none}
+.hero-grid{max-width:1400px;margin:auto;width:100%;display:grid;grid-template-columns:1fr 1.12fr;gap:30px;align-items:center;position:relative;z-index:2}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;color:#fff;background:#c9002b35;border:1px solid #ff315b99;padding:9px 14px;border-radius:30px;font-size:12px;font-weight:800;letter-spacing:1.5px;text-transform:uppercase}
+.dot{width:8px;height:8px;border-radius:50%;background:#ff1744;box-shadow:0 0 12px #ff1744}
+h1{font-size:clamp(42px,5.4vw,76px);line-height:.98;margin:24px 0 20px;letter-spacing:-2px;font-weight:950}h1 span{color:#ff3155;text-shadow:0 0 28px #e9003c66}h1 em{font-style:normal;color:var(--cyan)}
+.lead{font-size:18px;line-height:1.65;color:#d5e4f4;max-width:580px}
+.actions{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 34px}.btn{padding:15px 22px;border-radius:9px;text-decoration:none;font-weight:900;font-size:14px;display:inline-flex;align-items:center;gap:10px}.primary{background:linear-gradient(120deg,#ff1744,#b50025);color:white;box-shadow:0 10px 35px #e0003b55;border:1px solid #ff8298}.secondary{border:1px solid #42cfff88;color:#fff;background:#061a2dbb}
+.trust{display:flex;gap:24px;flex-wrap:wrap;color:#b9cce0;font-size:12px}.trust b{color:#fff}
+.visual{height:500px;position:relative;display:flex;align-items:center;justify-content:center;perspective:1000px}
+.orbit{position:absolute;width:440px;height:440px;border:1px solid #0bbdff55;border-radius:50%;box-shadow:0 0 70px #007bff22,inset 0 0 60px #007bff18;transform:rotateX(68deg)}
+.halo{position:absolute;width:470px;height:470px;border-radius:50%;background:radial-gradient(circle,#087bff38 0,transparent 65%);filter:blur(15px)}
+.laptop{position:absolute;width:min(530px,90%);height:315px;background:linear-gradient(145deg,#26354d,#070b15 35%,#111d31);border:3px solid #8ca5c6;border-radius:20px 20px 12px 12px;box-shadow:0 30px 70px #000,0 0 35px #008cff77;transform:rotateY(-13deg) rotateX(4deg);padding:13px;top:70px;z-index:2}
+.screen{height:100%;border-radius:10px;background:linear-gradient(135deg,#07182e,#06101e);padding:20px;overflow:hidden;border:1px solid #168fff66}
+.screen-top{display:flex;justify-content:space-between;color:#a7c5e9;font-size:10px;margin-bottom:18px}.screen-top strong{color:#fff;font-size:15px;letter-spacing:2px}
+.metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:9px}.metric{background:#102b4b;border:1px solid #167bcf66;padding:12px;border-radius:8px}.metric small{color:#8cb6df;font-size:9px}.metric b{display:block;font-size:21px;color:#fff;margin-top:7px}
+.chart{height:95px;margin-top:15px;border-bottom:1px solid #168fff55;background:linear-gradient(180deg,#00aaff30,transparent);clip-path:polygon(0 80%,12% 68%,23% 73%,35% 38%,48% 50%,60% 22%,70% 43%,82% 12%,100% 25%,100% 100%,0 100%)}
+.laptop-base{position:absolute;width:min(610px,100%);height:28px;top:378px;background:linear-gradient(#b4c9df,#273c56 40%,#070b16);clip-path:polygon(8% 0,92% 0,100% 100%,0 100%);border-radius:0 0 22px 22px;z-index:3;box-shadow:0 20px 30px #000}
+.tablet{position:absolute;width:220px;height:290px;right:0;bottom:35px;background:#101a2c;border:5px solid #a8bad0;border-radius:22px;padding:10px;z-index:4;transform:rotateY(-10deg) rotateZ(4deg);box-shadow:0 18px 55px #000,0 0 30px #00bfff55}
+.tablet-in{height:100%;border-radius:12px;background:linear-gradient(150deg,#0b2442,#07101e);padding:15px 10px}.tablet-in b{font-size:12px}.tiles{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin-top:18px}.tiles i{height:55px;border-radius:7px;background:linear-gradient(135deg,#0d78cc,#10253d);border:1px solid #2acaff66}
+.phone{position:absolute;width:95px;height:185px;right:185px;bottom:5px;background:#090e19;border:4px solid #a8b9ca;border-radius:18px;z-index:5;transform:rotate(7deg);box-shadow:0 15px 40px #000}.phone-in{margin:7px;background:linear-gradient(#0d2a4b,#070b16);height:calc(100% - 14px);border-radius:11px;padding:15px 7px;font-size:8px}.phone-in b{color:var(--cyan)}
+.ai{position:absolute;right:-5px;top:20px;width:100px;height:100px;border:2px solid #16cfff;border-radius:24px;display:grid;place-items:center;color:#fff;font-size:34px;font-weight:900;background:#062443;box-shadow:0 0 45px #00bfff99;transform:rotate(8deg)}
+.santa{position:absolute;top:18px;right:8%;font-size:42px;filter:drop-shadow(0 0 15px #ff1744);z-index:3}
+.services{max-width:1300px;margin:-8px auto 0;position:relative;z-index:3;padding:0 5vw 65px}
+.servicebar{display:grid;grid-template-columns:repeat(6,1fr);gap:10px;background:#07172beF;border:1px solid #168fff55;border-radius:18px;padding:18px;box-shadow:0 18px 60px #0008}
+.service{padding:12px 7px;text-align:center;border-right:1px solid #ffffff18}.service:last-child{border:0}.service .ico{font-size:27px;color:var(--cyan);text-shadow:0 0 15px #00bfff}.service b{display:block;font-size:11px;margin-top:9px;line-height:1.4}.service small{display:block;color:#8daecb;font-size:10px}
+.promo{margin:25px auto 0;max-width:1300px;padding:25px 30px;border:1px solid #ff345c88;border-radius:16px;background:linear-gradient(100deg,#9c0025,#e9003f 55%,#7e001d);display:flex;justify-content:space-between;align-items:center;gap:20px;box-shadow:0 12px 45px #c9002b44}.promo strong{font-size:clamp(20px,3vw,32px)}.promo p{margin:6px 0 0;color:#ffe1e8}
+.details{max-width:1300px;margin:0 auto;padding:45px 5vw 70px}.section-head{text-align:center;margin-bottom:30px}.section-head small{color:var(--cyan);letter-spacing:3px;font-weight:900}.section-head h2{font-size:36px;margin:10px 0}.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{padding:25px;border-radius:15px;background:linear-gradient(145deg,#111f35,#090e19);border:1px solid #168fff44;min-height:170px}.card .ico{font-size:27px;color:var(--cyan)}.card h3{margin:13px 0 8px}.card p{color:#a9bfd7;line-height:1.55;font-size:14px}
+.contact{background:linear-gradient(110deg,#080d18,#101a2b);border-top:1px solid #ffffff25;padding:28px 6vw}.contact-inner{max-width:1300px;margin:auto;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.contact-item{display:flex;gap:13px;align-items:center}.bubble{width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:#062f50;border:1px solid #16cfff;color:#fff;font-size:22px;box-shadow:0 0 22px #00bfff55}.contact-item small{display:block;color:#9db3ca}.contact-item b{font-size:19px}.tagline{text-align:center;font-size:14px;color:#c7d7e9}.tagline b{display:block;color:var(--cyan);font-size:17px;margin-top:5px}
+footer{text-align:center;padding:20px;color:#71869e;font-size:11px;background:#050812}
+@media(max-width:900px){.hero{padding-top:125px}.hero-grid{grid-template-columns:1fr}.visual{height:430px}.laptop{top:40px}.laptop-base{top:345px}.tablet{right:4%;bottom:15px}.phone{right:26%;bottom:0}.ai{right:2%;top:0}.servicebar{grid-template-columns:repeat(3,1fr)}.service:nth-child(3){border:0}.cards{grid-template-columns:1fr 1fr}.navlinks{gap:12px}.navlinks a{font-size:11px}}
+@media(max-width:580px){nav{height:68px;padding:0 4vw}.navlinks a{display:none}.brand{font-size:13px}.brandmark{width:38px;height:38px}.hero{padding:110px 5vw 35px;min-height:auto}.lead{font-size:15px}h1{font-size:46px}.visual{height:340px;transform:scale(.93);transform-origin:center}.laptop{height:230px;top:30px;padding:8px}.screen{padding:12px}.metric{padding:7px}.metric b{font-size:15px}.chart{height:60px}.laptop-base{top:262px}.tablet{width:145px;height:195px;right:0;bottom:8px}.tablet-in{padding:10px 7px}.tiles i{height:35px}.phone{width:70px;height:140px;right:30%;bottom:0}.ai{width:65px;height:65px;font-size:23px;right:0;top:0}.orbit{width:300px;height:300px}.santa{right:5%;font-size:30px}.servicebar{grid-template-columns:repeat(2,1fr);padding:10px}.service{border-right:1px solid #ffffff18!important}.service:nth-child(2n){border:0!important}.promo{display:block;padding:22px}.promo .btn{margin-top:15px}.cards{grid-template-columns:1fr}.contact-inner{align-items:flex-start}.contact-item b{font-size:16px}.tagline{text-align:left}}
+</style>
+</head>
+<body>
+<canvas class="snow" id="snow"></canvas>
+<nav>
+ <div class="brand"><div class="brandmark">K</div><div>KARBOX <small>GLOBAL</small></div></div>
+ <div class="navlinks"><a href="#servicios" data-es="SERVICIOS" data-en="SERVICES">SERVICIOS</a><a href="#contacto" data-es="CONTACTO" data-en="CONTACT">CONTACTO</a><button class="lang" id="lang">EN / ES</button></div>
+</nav>
+<main>
+<section class="hero">
+ <div class="santa" aria-hidden="true">🎅</div>
+ <div class="hero-grid">
+  <div>
+   <div class="eyebrow"><i class="dot"></i><span data-es="INNOVACIÓN Y TECNOLOGÍA" data-en="INNOVATION & TECHNOLOGY">INNOVACIÓN Y TECNOLOGÍA</span></div>
+   <h1 data-es="SOLUCIONES INTELIGENTES <span>PARA TU NEGOCIO</span>" data-en="SMART SOLUTIONS <span>FOR YOUR BUSINESS</span>">SOLUCIONES INTELIGENTES <span>PARA TU NEGOCIO</span></h1>
+   <p class="lead" data-es="Desarrollamos software a la medida, páginas web, aplicaciones, tiendas virtuales y soluciones de hardware. Tu idea, nuestra tecnología: juntos la hacemos realidad." data-en="We build custom software, websites, apps, online stores and hardware solutions. Your idea, our technology: together we make it happen.">Desarrollamos software a la medida, páginas web, aplicaciones, tiendas virtuales y soluciones de hardware. Tu idea, nuestra tecnología: juntos la hacemos realidad.</p>
+   <div class="actions"><a class="btn primary" href="https://wa.me/50664035313" data-es="✦ COTIZA TU PROYECTO" data-en="✦ GET A PROJECT QUOTE">✦ COTIZA TU PROYECTO</a><a class="btn secondary" href="#servicios" data-es="CONOCE LO QUE HACEMOS ↓" data-en="EXPLORE OUR SERVICES ↓">CONOCE LO QUE HACEMOS ↓</a></div>
+   <div class="trust"><span>✦ <b>Software</b> a medida</span><span>✦ <b>Apps</b> y web</span><span>✦ <b>Hardware</b> inteligente</span></div>
+  </div>
+  <div class="visual" aria-label="Composición tecnológica">
+   <div class="halo"></div><div class="orbit"></div>
+   <div class="laptop"><div class="screen"><div class="screen-top"><strong>KARBOX / GLOBAL</strong><span>● ● ●</span></div><div class="metrics"><div class="metric"><small>PROYECTOS</small><b>∞</b></div><div class="metric"><small>INNOVACIÓN</small><b>24/7</b></div><div class="metric"><small>IDEAS</small><b>100%</b></div></div><div class="chart"></div><div style="display:flex;gap:8px;margin-top:13px"><div style="height:9px;width:32%;background:#087bff;border-radius:9px"></div><div style="height:9px;width:20%;background:#16cfff;border-radius:9px"></div><div style="height:9px;width:15%;background:#ff1744;border-radius:9px"></div></div></div></div>
+   <div class="laptop-base"></div>
+   <div class="tablet"><div class="tablet-in"><b>KARBOX <span style="color:#16cfff">GLOBAL</span></b><p style="font-size:10px;color:#b7cce1">Tecnología que impulsa tus ideas.</p><div class="tiles"><i></i><i></i><i></i><i></i></div><p style="font-size:9px;color:#16cfff">SOFTWARE · WEB · APPS</p></div></div>
+   <div class="phone"><div class="phone-in"><b>KARBOX</b><p>Hola, bienvenido</p><div style="height:42px;background:#0d4a7a;border-radius:7px;margin:9px 0"></div><p>Soluciones digitales</p><div style="height:28px;background:#122b45;border-radius:6px"></div></div></div>
+   <div class="ai">AI</div>
+  </div>
+ </div>
+</section>
+<section class="services" id="servicios">
+ <div class="servicebar">
+  <div class="service"><div class="ico">⌨</div><b data-es="SOFTWARE" data-en="SOFTWARE">SOFTWARE</b><small data-es="A MEDIDA" data-en="CUSTOM BUILT">A MEDIDA</small></div>
+  <div class="service"><div class="ico">▣</div><b data-es="PÁGINAS WEB" data-en="WEBSITES">PÁGINAS WEB</b><small data-es="MODERNAS" data-en="MODERN">MODERNAS</small></div>
+  <div class="service"><div class="ico">▤</div><b data-es="TIENDAS VIRTUALES" data-en="ONLINE STORES">TIENDAS VIRTUALES</b><small data-es="Y VENTAS" data-en="& SALES">Y VENTAS</small></div>
+  <div class="service"><div class="ico">▯</div><b data-es="APLICACIONES" data-en="APPLICATIONS">APLICACIONES</b><small data-es="WEB Y MÓVILES" data-en="WEB & MOBILE">WEB Y MÓVILES</small></div>
+  <div class="service"><div class="ico">◈</div><b data-es="INTELIGENCIA ARTIFICIAL" data-en="ARTIFICIAL INTELLIGENCE">INTELIGENCIA ARTIFICIAL</b><small data-es="AUTOMATIZACIÓN" data-en="AUTOMATION">AUTOMATIZACIÓN</small></div>
+  <div class="service"><div class="ico">☁</div><b data-es="HARDWARE Y NUBE" data-en="HARDWARE & CLOUD">HARDWARE Y NUBE</b><small data-es="SOLUCIONES INTELIGENTES" data-en="SMART SOLUTIONS">SOLUCIONES INTELIGENTES</small></div>
+ </div>
+ <div class="promo"><div><strong data-es="🎄 ESTA NAVIDAD, HAZ REALIDAD TU IDEA" data-en="🎄 THIS CHRISTMAS, BRING YOUR IDEA TO LIFE">🎄 ESTA NAVIDAD, HAZ REALIDAD TU IDEA</strong><p data-es="¡Creamos tu página web, aplicación o sistema a tu medida!" data-en="We create your website, app or custom business system!">¡Creamos tu página web, aplicación o sistema a tu medida!</p></div><a class="btn secondary" href="https://wa.me/50664035313" data-es="HABLEMOS AHORA ↗" data-en="LET'S TALK ↗">HABLEMOS AHORA ↗</a></div>
+</section>
+<section class="details">
+ <div class="section-head"><small data-es="LO QUE HACEMOS" data-en="WHAT WE DO">LO QUE HACEMOS</small><h2 data-es="Tecnología creada alrededor de tu idea" data-en="Technology built around your idea">Tecnología creada alrededor de tu idea</h2></div>
+ <div class="cards">
+  <article class="card"><div class="ico">⌘</div><h3 data-es="Desarrollo de software" data-en="Software development">Desarrollo de software</h3><p data-es="Sistemas administrativos, plataformas y herramientas digitales diseñadas para las necesidades reales de tu negocio." data-en="Management systems, platforms and digital tools designed around your business needs.">Sistemas administrativos, plataformas y herramientas digitales diseñadas para las necesidades reales de tu negocio.</p></article>
+  <article class="card"><div class="ico">▣</div><h3 data-es="Páginas web y tiendas" data-en="Websites & online stores">Páginas web y tiendas</h3><p data-es="Sitios profesionales, catálogos, comercio electrónico y experiencias que conectan tu marca con tus clientes." data-en="Professional websites, catalogs, e-commerce and experiences that connect your brand with customers.">Sitios profesionales, catálogos, comercio electrónico y experiencias que conectan tu marca con tus clientes.</p></article>
+  <article class="card"><div class="ico">▯</div><h3 data-es="Aplicaciones y soluciones" data-en="Apps & smart solutions">Aplicaciones y soluciones</h3><p data-es="Aplicaciones web y móviles, integración de servicios, automatización, hardware y tecnología inteligente." data-en="Web and mobile apps, service integrations, automation, hardware and smart technology.">Aplicaciones web y móviles, integración de servicios, automatización, hardware y tecnología inteligente.</p></article>
+ </div>
+</section>
+<section class="contact" id="contacto">
+ <div class="contact-inner">
+  <div class="contact-item"><div class="bubble">✆</div><div><small data-es="COSTA RICA · WHATSAPP" data-en="COSTA RICA · WHATSAPP">COSTA RICA · WHATSAPP</small><b>+506 6403 5313</b></div></div>
+  <div class="contact-item"><div class="bubble">✆</div><div><small data-es="PANAMÁ · WHATSAPP" data-en="PANAMA · WHATSAPP">PANAMÁ · WHATSAPP</small><b>+507 6507 8685</b></div></div>
+  <div class="tagline" data-es="TU IDEA, NUESTRA TECNOLOGÍA" data-en="YOUR IDEA, OUR TECHNOLOGY">TU IDEA, NUESTRA TECNOLOGÍA<b data-es="JUNTOS LO HACEMOS REALIDAD" data-en="TOGETHER, WE MAKE IT REAL">JUNTOS LO HACEMOS REALIDAD</b></div>
+ </div>
+ <div class="contact-inner" style="margin-top:22px">
+  <div class="contact-item"><div class="bubble">✉</div><div><small data-es="ESCRÍBENOS" data-en="EMAIL US">ESCRÍBENOS</small><b style="font-size:16px">FabulosaPlay@gmail.com</b></div></div>
+  <div class="contact-item"><div class="bubble">◎</div><div><small data-es="NUESTRA WEB" data-en="OUR WEBSITE">NUESTRA WEB</small><b style="font-size:16px">www.karboxglobal.online</b></div></div>
+  <div class="contact-item"><div class="bubble">▶</div><div><small data-es="TAMBIÉN CONÓCENOS EN" data-en="ALSO VISIT">TAMBIÉN CONÓCENOS EN</small><b style="font-size:16px"><a href="https://fabulosaplay.online" style="color:#fff;text-decoration:none">FabulosaPlay.online ↗</a></b></div></div>
+ </div>
+</section>
+</main>
+<footer>© <span id="year"></span> KARBOX GLOBAL · SOFTWARE · HARDWARE · SOLUCIONES INTELIGENTES</footer>
+<script>
+const canvas=document.getElementById('snow'),ctx=canvas.getContext('2d');let flakes=[];
+function resize(){canvas.width=innerWidth;canvas.height=innerHeight;flakes=Array.from({length:Math.min(130,Math.floor(innerWidth/9))},()=>({x:Math.random()*canvas.width,y:Math.random()*canvas.height,r:Math.random()*2.6+.5,v:Math.random()*1.3+.45,w:Math.random()*1.1-.55}))}
+function snow(){ctx.clearRect(0,0,canvas.width,canvas.height);ctx.fillStyle='rgba(255,255,255,.9)';for(const f of flakes){ctx.beginPath();ctx.arc(f.x,f.y,f.r,0,Math.PI*2);ctx.fill();f.y+=f.v;f.x+=f.w;if(f.y>canvas.height+5){f.y=-5;f.x=Math.random()*canvas.width}if(f.x>canvas.width+5)f.x=-5;if(f.x<-5)f.x=canvas.width+5}requestAnimationFrame(snow)}
+addEventListener('resize',resize);resize();snow();document.getElementById('year').textContent=new Date().getFullYear();
+let lang='es';document.getElementById('lang').addEventListener('click',()=>{lang=lang==='es'?'en':'es';document.documentElement.lang=lang;document.querySelectorAll('[data-es]').forEach(el=>{const value=el.getAttribute('data-'+lang);if(value!==null){if(value.includes('<span>'))el.innerHTML=value;else el.textContent=value}});document.getElementById('lang').textContent=lang==='es'?'EN / ES':'ES / EN'});
+</script>
+</body></html>
